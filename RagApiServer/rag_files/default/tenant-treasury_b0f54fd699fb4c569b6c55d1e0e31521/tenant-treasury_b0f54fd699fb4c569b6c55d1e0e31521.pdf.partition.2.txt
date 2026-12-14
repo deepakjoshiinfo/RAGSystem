@@ -1,0 +1,25 @@
+ + vector search + semantic re-ranking) in Azure AI Search.
+Security Trimming & AI Governance: Implemented document-level security trimming via Microsoft Entra ID,
+VNet Private Endpoints, and Azure AI Content Safety Prompt Shields, alongside groundedness evaluation and
+Redis semantic caching through Azure API Management.
+Tech Stack: Azure OpenAI (GPT-4o), Azure AI Search, Azure AI Document Intelligence, Azure API Management,
+Microsoft Entra ID, Redis, .NET 8
+3. Deterministic Collateral & Loan Allocation Copilot (MCP &
+Multi-Agent Architecture)
+Agentic Financial Compliance Prototype
+Eliminating LLM Arithmetic Hallucinations: Designed a multi-agent compliance engine combining Microsoft
+Semantic Kernel and Model Context Protocol (MCP) tools to extract Eligibility Criteria (EC) and Concentration
+Tests (CT) from unstructured deal documents while delegating all quantitative math to deterministic C# and
+Python calculation engines.
+Auditable Governance & HITL Compliance: Exposed governed MCP tools to validate bond registers,
+compute haircut-adjusted collateral values, enforce issuer/sector caps, and integrate human-in-the-loop (HITL)
+approval gates with end-to-end audit telemetry in Azure SQL and Application Insights.
+Tech Stack: Microsoft Semantic Kernel, Model Context Protocol (MCP), Python, .NET 8, Azure OpenAI, Azure
+Service Bus, Azure SQL, Application Insights
+CERTIFICATIONS, PUBLICATIONS & EDUCATION
+Certifications Microsoft Certified: Azure Solutions Architect Expert  |  Certified ScrumMaster (CSM)
+Publications & Notes Author of enterprise architecture, AI governance, and distributed data synchronization
+notes at https://www.deepakjoshi.info
+Education Master of Computer Applications (MCA), UP Technical University, Lucknow  |
+Bachelor of Science (B.Sc.), Kumaun University, Nainital
+Deepak Joshi — Principal Engineer & Enterprise AI Solution Architect Page 3 of 3

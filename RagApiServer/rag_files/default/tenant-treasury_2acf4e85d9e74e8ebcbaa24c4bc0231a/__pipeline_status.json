@@ -1,0 +1,245 @@
+{
+  "index": "default",
+  "document_id": "tenant-treasury_2acf4e85d9e74e8ebcbaa24c4bc0231a",
+  "execution_id": "3d5bb742fba54d9d9f44d640263ab46a",
+  "steps": [
+    "extract",
+    "partition",
+    "gen_embeddings",
+    "save_records"
+  ],
+  "remaining_steps": [],
+  "completed_steps": [
+    "extract",
+    "partition",
+    "gen_embeddings",
+    "save_records"
+  ],
+  "tags": {
+    "tenant": [
+      "tenant-treasury"
+    ],
+    "filename": [
+      "Deepak Joshi - Principal Engineer \u0026 Enterprise AI Solution Architect.pdf"
+    ]
+  },
+  "creation": "2026-12-13T10:10:54.630566+00:00",
+  "last_update": "2026-12-13T10:10:55.177373+00:00",
+  "files": [
+    {
+      "id": "89b705bf43b54b7abc2609de78899d58",
+      "name": "tenant-treasury_2acf4e85d9e74e8ebcbaa24c4bc0231a.pdf",
+      "size": 188672,
+      "mime_type": "application/pdf",
+      "artifact_type": "Undefined",
+      "partition_number": 0,
+      "section_number": 0,
+      "tags": {
+        "tenant": [
+          "tenant-treasury"
+        ],
+        "filename": [
+          "Deepak Joshi - Principal Engineer \u0026 Enterprise AI Solution Architect.pdf"
+        ]
+      },
+      "processed_by": [
+        "extract"
+      ],
+      "generated_files": {
+        "tenant-treasury_2acf4e85d9e74e8ebcbaa24c4bc0231a.pdf.extract.txt": {
+          "id": "46cffd09d5c446ab8c5e834c8ccab0e9",
+          "name": "tenant-treasury_2acf4e85d9e74e8ebcbaa24c4bc0231a.pdf.extract.txt",
+          "size": 9388,
+          "mime_type": "text/plain",
+          "artifact_type": "ExtractedText",
+          "partition_number": 0,
+          "section_number": 0,
+          "tags": {
+            "tenant": [
+              "tenant-treasury"
+            ],
+            "filename": [
+              "Deepak Joshi - Principal Engineer \u0026 Enterprise AI Solution Architect.pdf"
+            ]
+          },
+          "parent_id": "89b705bf43b54b7abc2609de78899d58",
+          "source_partition_id": "",
+          "content_sha256": "",
+          "processed_by": [
+            "extract",
+            "partition"
+          ]
+        },
+        "tenant-treasury_2acf4e85d9e74e8ebcbaa24c4bc0231a.pdf.extract.json": {
+          "id": "2a5b9d7c815240ec8776c85c2681626f",
+          "name": "tenant-treasury_2acf4e85d9e74e8ebcbaa24c4bc0231a.pdf.extract.json",
+          "size": 9388,
+          "mime_type": "text/plain",
+          "artifact_type": "ExtractedContent",
+          "partition_number": 0,
+          "section_number": 0,
+          "tags": {
+            "tenant": [
+              "tenant-treasury"
+            ],
+            "filename": [
+              "Deepak Joshi - Principal Engineer \u0026 Enterprise AI Solution Architect.pdf"
+            ]
+          },
+          "parent_id": "89b705bf43b54b7abc2609de78899d58",
+          "source_partition_id": "",
+          "content_sha256": "",
+          "processed_by": [
+            "extract"
+          ]
+        },
+        "tenant-treasury_2acf4e85d9e74e8ebcbaa24c4bc0231a.pdf.partition.0.txt": {
+          "id": "6e6bff13ddb848f5816f0b4ddbfbad64",
+          "name": "tenant-treasury_2acf4e85d9e74e8ebcbaa24c4bc0231a.pdf.partition.0.txt",
+          "size": 4164,
+          "mime_type": "text/plain",
+          "artifact_type": "TextPartition",
+          "partition_number": 0,
+          "section_number": 0,
+          "tags": {
+            "tenant": [
+              "tenant-treasury"
+            ],
+            "filename": [
+              "Deepak Joshi - Principal Engineer \u0026 Enterprise AI Solution Architect.pdf"
+            ]
+          },
+          "parent_id": "89b705bf43b54b7abc2609de78899d58",
+          "source_partition_id": "",
+          "content_sha256": "1855b8d8129dcb0cdb23cb813e758f0388a2de7f7d05f58d9e95a1161a1e2eab",
+          "processed_by": [
+            "partition",
+            "gen_embeddings/AI.Ollama.OllamaTextEmbeddingGenerator/__"
+          ]
+        },
+        "tenant-treasury_2acf4e85d9e74e8ebcbaa24c4bc0231a.pdf.partition.1.txt": {
+          "id": "ef748ca75d1144d48cf85e6fee04ca75",
+          "name": "tenant-treasury_2acf4e85d9e74e8ebcbaa24c4bc0231a.pdf.partition.1.txt",
+          "size": 4368,
+          "mime_type": "text/plain",
+          "artifact_type": "TextPartition",
+          "partition_number": 1,
+          "section_number": 0,
+          "tags": {
+            "tenant": [
+              "tenant-treasury"
+            ],
+            "filename": [
+              "Deepak Joshi - Principal Engineer \u0026 Enterprise AI Solution Architect.pdf"
+            ]
+          },
+          "parent_id": "89b705bf43b54b7abc2609de78899d58",
+          "source_partition_id": "",
+          "content_sha256": "bf0a63df32cadeaa951acba317839bd90b44505c8ec66f9bc05ce893dae066ac",
+          "processed_by": [
+            "partition",
+            "gen_embeddings/AI.Ollama.OllamaTextEmbeddingGenerator/__"
+          ]
+        },
+        "tenant-treasury_2acf4e85d9e74e8ebcbaa24c4bc0231a.pdf.partition.2.txt": {
+          "id": "e9bfb527411247bcbf442876c952c703",
+          "name": "tenant-treasury_2acf4e85d9e74e8ebcbaa24c4bc0231a.pdf.partition.2.txt",
+          "size": 1890,
+          "mime_type": "text/plain",
+          "artifact_type": "TextPartition",
+          "partition_number": 2,
+          "section_number": 0,
+          "tags": {
+            "tenant": [
+              "tenant-treasury"
+            ],
+            "filename": [
+              "Deepak Joshi - Principal Engineer \u0026 Enterprise AI Solution Architect.pdf"
+            ]
+          },
+          "parent_id": "89b705bf43b54b7abc2609de78899d58",
+          "source_partition_id": "",
+          "content_sha256": "c0aa2868acb51fea56540f0a1235cbab5aaf6af2a3df78d59224f52dfb0496bb",
+          "processed_by": [
+            "partition",
+            "gen_embeddings/AI.Ollama.OllamaTextEmbeddingGenerator/__"
+          ]
+        },
+        "tenant-treasury_2acf4e85d9e74e8ebcbaa24c4bc0231a.pdf.partition.0.txt.AI.Ollama.OllamaTextEmbeddingGenerator.__.text_embedding": {
+          "id": "363a8c714d4a41a8b9b9072b1c2d24c6",
+          "name": "tenant-treasury_2acf4e85d9e74e8ebcbaa24c4bc0231a.pdf.partition.0.txt.AI.Ollama.OllamaTextEmbeddingGenerator.__.text_embedding",
+          "size": 9779,
+          "mime_type": "float[]",
+          "artifact_type": "TextEmbeddingVector",
+          "partition_number": 0,
+          "section_number": 0,
+          "tags": {
+            "tenant": [
+              "tenant-treasury"
+            ],
+            "filename": [
+              "Deepak Joshi - Principal Engineer \u0026 Enterprise AI Solution Architect.pdf"
+            ]
+          },
+          "parent_id": "89b705bf43b54b7abc2609de78899d58",
+          "source_partition_id": "6e6bff13ddb848f5816f0b4ddbfbad64",
+          "content_sha256": "",
+          "processed_by": [
+            "gen_embeddings",
+            "save_records"
+          ]
+        },
+        "tenant-treasury_2acf4e85d9e74e8ebcbaa24c4bc0231a.pdf.partition.1.txt.AI.Ollama.OllamaTextEmbeddingGenerator.__.text_embedding": {
+          "id": "79879f61da4848b1a6411aa63d9392b8",
+          "name": "tenant-treasury_2acf4e85d9e74e8ebcbaa24c4bc0231a.pdf.partition.1.txt.AI.Ollama.OllamaTextEmbeddingGenerator.__.text_embedding",
+          "size": 9761,
+          "mime_type": "float[]",
+          "artifact_type": "TextEmbeddingVector",
+          "partition_number": 1,
+          "section_number": 0,
+          "tags": {
+            "tenant": [
+              "tenant-treasury"
+            ],
+            "filename": [
+              "Deepak Joshi - Principal Engineer \u0026 Enterprise AI Solution Architect.pdf"
+            ]
+          },
+          "parent_id": "89b705bf43b54b7abc2609de78899d58",
+          "source_partition_id": "ef748ca75d1144d48cf85e6fee04ca75",
+          "content_sha256": "",
+          "processed_by": [
+            "gen_embeddings",
+            "save_records"
+          ]
+        },
+        "tenant-treasury_2acf4e85d9e74e8ebcbaa24c4bc0231a.pdf.partition.2.txt.AI.Ollama.OllamaTextEmbeddingGenerator.__.text_embedding": {
+          "id": "a9a6e55c97b24aeb9284082799dc8563",
+          "name": "tenant-treasury_2acf4e85d9e74e8ebcbaa24c4bc0231a.pdf.partition.2.txt.AI.Ollama.OllamaTextEmbeddingGenerator.__.text_embedding",
+          "size": 9757,
+          "mime_type": "float[]",
+          "artifact_type": "TextEmbeddingVector",
+          "partition_number": 2,
+          "section_number": 0,
+          "tags": {
+            "tenant": [
+              "tenant-treasury"
+            ],
+            "filename": [
+              "Deepak Joshi - Principal Engineer \u0026 Enterprise AI Solution Architect.pdf"
+            ]
+          },
+          "parent_id": "89b705bf43b54b7abc2609de78899d58",
+          "source_partition_id": "e9bfb527411247bcbf442876c952c703",
+          "content_sha256": "",
+          "processed_by": [
+            "gen_embeddings",
+            "save_records"
+          ]
+        }
+      }
+    }
+  ],
+  "args": {},
+  "previous_executions_to_purge": []
+}

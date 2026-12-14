@@ -1,0 +1,40 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="RagCrossPlatformClient.MainWindow"
+        Title="Enterprise Private AI Knowledge Base"
+        Width="880" Height="620" Background="#F4F6F9">
+    <Grid RowDefinitions="Auto,Auto,*,Auto" Margin="16">
+
+        <!-- Row 0: Server & Multi-Tenant Client Configuration -->
+        <Border Grid.Row="0" Background="White" CornerRadius="6" Padding="12" Margin="0,0,0,10">
+            <StackPanel Orientation="Horizontal" Spacing="10">
+                <TextBlock Text="Server URL:" VerticalAlignment="Center" FontWeight="SemiBold"/>
+                <TextBox x:Name="ServerUrlBox" Text="http://localhost:5005" Width="210"/>
+
+                <TextBlock Text="Tenant ID:" VerticalAlignment="Center" FontWeight="SemiBold"/>
+                <TextBox x:Name="TenantIdBox" Text="client-acme-01" Width="150"/>
+
+                <Button x:Name="UploadBtn" Content="Upload PDF / Excel / Image"
+                        Click="UploadBtn_Click" Background="#0066CC" Foreground="White" FontWeight="SemiBold"/>
+            </StackPanel>
+        </Border>
+
+        <!-- Row 1: Status Bar -->
+        <TextBlock x:Name="StatusText" Grid.Row="1" Text="Ready. Connected to local private RAG server."
+                   Foreground="#4A5568" Margin="4,0,0,8" FontStyle="Italic"/>
+
+        <!-- Row 2: Chat History & Citations -->
+        <Border Grid.Row="2" Background="White" CornerRadius="6" Padding="10" Margin="0,0,0,10">
+            <TextBox x:Name="ChatHistoryBox" IsReadOnly="True" TextWrapping="Wrap"
+                     AcceptsReturn="True" BorderThickness="0" FontSize="14"/>
+        </Border>
+
+        <!-- Row 3: Question Input -->
+        <Grid Grid.Row="3" ColumnDefinitions="*,Auto">
+            <TextBox x:Name="QuestionBox" Grid.Column="0" Height="40" FontSize="14"
+                     Watermark="Ask a question about your uploaded documents..." KeyDown="QuestionBox_KeyDown"/>
+            <Button x:Name="AskBtn" Grid.Column="1" Content="Ask AI" Width="100" Height="40" Margin="8,0,0,0"
+                    Background="#10B981" Foreground="White" FontWeight="Bold" Click="AskBtn_Click"/>
+        </Grid>
+    </Grid>
+</Window>

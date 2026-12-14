@@ -1,0 +1,56 @@
+West Markets Secure Note Program (SNP).
+AI-Native Modernization & PoV Leadership: Drive AI-native platform modernization and Proof of Value (PoV)
+initiatives focused on intelligent document processing and automated portfolio insights within stringent banking
+regulatory and data-residency constraints.
+Architectural Governance & Technical Leadership: Chair architecture forums, author Architecture Decision
+Records (ADRs), lead technology evaluations, enforce zero-trust security governance, and establish
+engineering standards across cross-functional delivery teams.
+WSP India — Noida, India Jun 2015 – Oct 2024
+Solution Architect
+Cloud-Native Modernization: Led end-to-end solution architecture and cloud migration programs transitioning
+legacy on-premises enterprise applications and SQL Server workloads to Azure App Services, Azure Functions,
+and Azure SQL.
+Zero-Trust Security & Infrastructure as Code: Architected enterprise security baselines using Microsoft
+Entra ID, VNet Private Endpoints, and Azure Key Vault, while standardizing Terraform/ARM templates and
+automated CI/CD pipelines across global engineering teams.
+Executive & Stakeholder Consulting: Partnered with business and technology leaders to translate complex
+operational workflows into resilient, cost-efficient, and maintainable enterprise architectures.
+HyTech Professionals India Pvt. Ltd. — Noida, India Oct 2010 – Jun 2015
+Associate Lead
+Healthcare & Asset Management Delivery (CollectRx): Led a 4-engineer team building automated
+healthcare document/fax ingestion pipelines (Interfax API), rule-based reimbursement routing, manager
+approval queues, and bidirectional Salesforce Web API integrations using ASP.NET, Web API, and SQL Server.
+ConQsys Info. Pvt. Ltd. — Noida, India Apr 2007 – Oct 2010
+Software Developer
+Distributed Enterprise Systems: Designed and built enterprise .NET and SharePoint workflow automation
+platforms, multi-tier memory/disk caching WCF services, and distributed SQL Server data synchronization
+architectures.
+INDEPENDENT AI & ENTERPRISE ARCHITECTURE PORTFOLIO
+End-to-end reference architectures and working prototypes designed and implemented independently to validate private
+RAG, multimodal ingestion, and deterministic multi-agent governance patterns (separate from employer deployments).
+Deepak Joshi — Principal Engineer & Enterprise AI Solution Architect Page 2 of 31. Private Multi-Tenant Multimodal RAG & Enterprise Knowledge
+Platform
+Independent Architecture Prototype
+Air-Gapped & Offline Private Architecture: Designed an offline-capable reference architecture keeping
+document ingestion, vector indexing, and LLM inference strictly inside private boundaries with zero external
+cloud API dependencies.
+Multimodal Ingestion & Normalization Pipeline: Built a .NET 9 ASP.NET Core Web API using Microsoft
+Kernel Memory to convert multi-sheet Excel workbooks into structured Markdown tables (ClosedXML), extract
+tables/text from scanned images via local vision LLMs (Qwen2.5-VL), and index PDFs/DOCX files with source-
+level citations.
+Multi-Tenant Isolation & Inference Abstraction: Engineered strict tenant-level data isolation (X-Tenant-Id
+metadata filtering) across vector and document stores, running locally on Ollama (Llama 3.1, nomic-embed-
+text) with a pluggable provider abstraction supporting Qdrant and high-concurrency vLLM clusters, paired with
+a cross-platform Avalonia UI (.NET 9) desktop client.
+Tech Stack: .NET 9, ASP.NET Core Web API, Microsoft Kernel Memory, Avalonia UI, Ollama (Llama 3.1, Qwen2.5-
+VL, nomic-embed-text), Qdrant, vLLM, ClosedXML
+2. Enterprise RAG Knowledge & Regulatory Compliance Assistant Zero-Trust Cloud RAG Architecture
+Hybrid Retrieval & Citation Grounding: Architected a zero-trust cloud RAG system for querying complex
+financial and regulatory term sheets using layout-aware Azure AI Document Intelligence and hybrid retrieval
+(BM25 keyword + vector search + semantic re-ranking) in Azure AI Search.
+Security Trimming & AI Governance: Implemented document-level security trimming via Microsoft Entra ID,
+VNet Private Endpoints, and Azure AI Content Safety Prompt Shields, alongside groundedness evaluation and
+Redis semantic caching through Azure API Management.
+Tech Stack: Azure OpenAI (GPT-4o), Azure AI Search, Azure AI Document Intelligence, Azure API Management,
+Microsoft Entra ID, Redis, .NET 8
+3. 

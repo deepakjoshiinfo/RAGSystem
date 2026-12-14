@@ -1,0 +1,72 @@
+Deepak Joshi
+Principal Engineer – Enterprise & AI Solution Architecture
+Greater Noida, India  |  +91-9899835174  |  me@deepakjoshi.info  |  https://www.deepakjoshi.info
+LEADERSHIP & PEDIGREE CORE AI & ARCHITECTURE
+FOCUS CLOUD, DOMAIN & CREDENTIALS
+19+ Years Enterprise Architecture
+Principal Engineer @ NatWest
+Group
+Enterprise RAG, Multi-Agent AI,
+Private LLMs, MCP & LLMOps
+Azure Solutions Architect Expert |
+CSM
+Banking, Financial Services &
+Healthcare
+EXECUTIVE SUMMARY
+Principal Engineer and Enterprise Solution Architect with 19+ years of experience translating complex business
+challenges into secure, scalable, and compliant enterprise platforms across Banking, Financial Services, and
+Healthcare. Currently serving at NatWest Group, driving end-to-end solution architecture, cloud-native
+modernization, security governance, and AI-native initiatives within stringent regulatory boundaries. Combines
+nearly two decades of hands-on engineering pedigree in .NET 8/9, C#, distributed systems, and Microsoft Azure
+with deep applied Generative AI architecture—designing multi-tenant Retrieval-Augmented Generation (RAG),
+multimodal document intelligence, deterministic multi-agent systems via Model Context Protocol (MCP), and
+private offline LLM deployments that move emerging capabilities beyond Proof of Value into production-ready
+enterprise assets.
+CORE ARCHITECTURE COMPETENCIES
+ARCHITECTURAL
+DOMAIN CAPABILITIES, PLATFORMS & GOVERNANCE
+Enterprise & Solution
+Architecture
+End-to-End Solution Architecture, Organization-Wide Reference Architectures,
+Microservices & Distributed Systems, Event-Driven Architecture, API-Led
+Integration, Cloud-Native Modernization, Multi-Tenant Data Isolation, Architecture
+Decision Records (ADRs), Technical Governance
+Enterprise GenAI &
+Agentic Systems
+Large Language Models (LLMs), Multi-Tenant & Multimodal RAG, Hybrid Retrieval
+& Document-Level Security Trimming, Deterministic Multi-Agent Orchestration
+(Planning, Memory, Tool-Use), Microsoft Semantic Kernel, Kernel Memory, Model
+Context Protocol (MCP), LangChain / LangGraph, Human-in-the-Loop (HITL)
+Compliance, Responsible AI & Guardrails
+AI Infrastructure &
+LLMOps
+Private & Offline LLM Serving (Ollama, vLLM, OpenAI-Compatible Endpoints),
+Open-Source Models (Llama 3.1, Qwen 2.5 / Qwen2.5-VL, Nomic Embeddings),
+Azure OpenAI, Azure AI Foundry & AWS Bedrock, Vector Search (Qdrant, Azure AI
+Search), Azure AI Document Intelligence, RAG Groundedness Evaluation & Token
+FinOps
+Cloud & Zero-Trust
+Security Architecture
+Microsoft Azure (AKS, Functions, App Services, Logic Apps, API Management,
+Service Bus, Data Factory), AWS (Bedrock, Lambda), Zero-Trust Architecture, Data
+Residency & PII Protection, Microsoft Entra ID, VNet Private Endpoints, Azure Key
+Vault, OAuth 2.0 / OIDC, Infrastructure as Code (Terraform & ARM)
+Deepak Joshi — Principal Engineer & Enterprise AI Solution Architect Page 1 of 3ARCHITECTURAL
+DOMAIN CAPABILITIES, PLATFORMS & GOVERNANCE
+Engineering & Data
+Platforms
+C#, .NET 8 / .NET 9, ASP.NET Core Web API, Cross-Platform Desktop UI (Avalonia
+UI), Python (AI/ML & Deterministic Calculation Engines), Angular, React,
+TypeScript, MS SQL Server, Azure SQL, Redis, Azure DevOps & GitHub Actions
+PROFESSIONAL EXPERIENCE
+NatWest Group — Gurugram, India Oct 2024 – Present
+Principal Engineer – Enterprise & AI Solution Architecture
+Enterprise Platform Architecture: Own end-to-end solution architecture for the Treasury Securitisation
+Platform (SFP), supporting Synthetic Risk Transfer (SRT) transactions, corporate and retail loan portfolio
+management, and the daily-expiring NatWest Markets Secure Note Program (SNP).
+AI-Native Modernization & PoV Leadership: Drive AI-native platform modernization and Proof of Value (PoV)
+initiatives focused on intelligent document processing and automated portfolio insights within stringent banking
+regulatory and data-residency constraints.
+Architectural Governance & Technical Leadership: Chair architecture forums, author Architecture Decision
+Records (ADRs), lead technology evaluations, enforce zero-trust security governance, and establish
+engineering standards across cross-functional delivery teams.
